@@ -1,0 +1,1292 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --plum: #20111B;
+    --sage: #C1CE9C;
+    --ivory: #FFFFF0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--plum);
+    color: var(--ivory);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* OPENING PAGE */
+
+.opening-page {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 35px 8%;
+    background:
+        radial-gradient(ellipse at 50% 45%,
+        #392332 0%,
+        #20111B 70%);
+}
+
+/* SATIN GLOW */
+
+.opening-page::before {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(193,206,156,0.09),
+        transparent 70%
+    );
+
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.opening-page::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid rgba(193,206,156,0.16);
+    border-radius: 25px;
+    pointer-events: none;
+}
+
+/* TOP */
+
+.top-note {
+    z-index: 1;
+    margin-top: 20px;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--sage);
+    opacity: 0.85;
+}
+
+/* CONTENT */
+
+.opening-content {
+    z-index: 1;
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    animation: appear 1.2s ease both;
+}
+
+.small-heading {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: var(--sage);
+    margin-bottom: 20px;
+    transform: rotate(-3deg);
+}
+
+/* TITLE */
+
+.opening-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 9vw, 100px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color: var(--ivory);
+}
+
+.opening-content h1 span {
+    color: var(--sage);
+    font-style: italic;
+}
+
+/* TEXT */
+
+.intro {
+    max-width: 410px;
+    margin-top: 25px;
+
+    font-size: 14px;
+    line-height: 1.9;
+    color: rgba(255,255,240,0.72);
+}
+
+/* BUTTON */
+
+.start-button {
+    display: inline-block;
+    margin-top: 38px;
+    padding: 15px 32px;
+
+    border-radius: 50px;
+    background: var(--sage);
+    color: var(--plum);
+
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    transition: 0.35s ease;
+    box-shadow: 0 5px 25px rgba(193,206,156,0.12);
+}
+
+.start-button:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 10px 35px rgba(193,206,156,0.25);
+}
+
+/* FOOTER */
+
+.bottom-note {
+    z-index: 1;
+    margin-bottom: 20px;
+
+    font-family: 'Caveat', cursive;
+    font-size: 18px;
+    color: var(--sage);
+    opacity: 0.8;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .opening-page {
+        padding: 25px 20px;
+    }
+
+    .opening-content h1 {
+        font-size: 58px;
+    }
+
+    .intro {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+
+    .top-note {
+        font-size: 8px;
+    }
+
+}
+
+/* ==========================
+   CHAPTER PAGES
+========================== */
+
+.chapter-page {
+    min-height: 100vh;
+    padding: 30px 7%;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background:
+        radial-gradient(ellipse at 50% 45%,
+        #392332,
+        #20111B 75%);
+}
+
+.chapter-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.back-button {
+    color: #C1CE9C;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.chapter-nav span {
+    color: #C1CE9C;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.beginning-content {
+    max-width: 700px;
+    width: 100%;
+    margin: 70px auto;
+    text-align: center;
+
+    animation: appear 1s ease both;
+}
+
+.chapter-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #C1CE9C;
+}
+
+.beginning-content h1 {
+    margin-top: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 9vw, 90px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #FFFFF0;
+}
+
+.beginning-content h1 em {
+    color: #C1CE9C;
+    font-weight: 500;
+}
+
+.beginning-text {
+    max-width: 470px;
+    margin: 30px auto;
+    font-size: 14px;
+    line-height: 2;
+    color: rgba(255,255,240,0.78);
+}
+
+/* LITTLE NOTE */
+
+.little-note {
+    max-width: 390px;
+    margin: 40px auto;
+    padding: 28px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,240,0.10),
+        rgba(193,206,156,0.07),
+        rgba(255,255,240,0.03)
+    );
+
+    border: 1px solid rgba(193,206,156,0.25);
+    border-radius: 22px;
+
+    box-shadow:
+        0 12px 40px rgba(0,0,0,0.15),
+        inset 0 1px 12px rgba(255,255,240,0.05);
+}
+
+.note-heading {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #C1CE9C;
+}
+
+.little-note p {
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #FFFFF0;
+}
+
+.handwritten {
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+    color: #C1CE9C;
+    margin: 35px 0;
+    transform: rotate(-2deg);
+}
+
+/* NEXT BUTTON */
+
+.next-button {
+    display: inline-block;
+    padding: 14px 28px;
+
+    background: #C1CE9C;
+    color: #20111B;
+
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.next-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(193,206,156,0.2);
+}
+
+.chapter-footer {
+    text-align: center;
+    color: rgba(193,206,156,0.6);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    .chapter-page {
+        padding: 25px;
+    }
+
+    .chapter-nav span {
+        font-size: 8px;
+    }
+
+    .beginning-content {
+        margin: 55px auto;
+    }
+
+    .little-note {
+        padding: 22px;
+    }
+}
+
+/* ==========================
+   THE ARCHIVE
+========================== */
+
+.archive-page {
+    min-height: 100vh;
+    padding: 30px 7%;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(ellipse at 50% 20%,
+        #392332,
+        #20111B 75%);
+}
+
+.archive-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 85px auto 70px;
+    animation: appear 1s ease both;
+}
+
+.archive-header h1 {
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(60px, 9vw, 95px);
+    font-weight: 500;
+    color: #FFFFF0;
+}
+
+.archive-header h1 em {
+    color: #C1CE9C;
+}
+
+.archive-header > p {
+    margin: 20px auto;
+    max-width: 420px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: rgba(255,255,240,0.75);
+}
+
+.archive-handwriting {
+    display: block;
+    margin-top: 25px;
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #C1CE9C;
+    transform: rotate(-2deg);
+}
+
+/* ARCHIVE SECTION */
+
+.archive-intro {
+    max-width: 950px;
+    margin: auto;
+}
+
+.archive-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(193,206,156,0.3);
+
+    color: #C1CE9C;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* MEMORY BOX */
+
+.memory-placeholder {
+    min-height: 320px;
+    margin-top: 30px;
+    padding: 45px 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            130deg,
+            rgba(255,255,240,0.09),
+            rgba(193,206,156,0.08),
+            rgba(255,255,240,0.025)
+        );
+
+    border: 1px solid rgba(193,206,156,0.2);
+
+    box-shadow:
+        inset 0 1px 15px rgba(255,255,240,0.05),
+        0 20px 50px rgba(0,0,0,0.15);
+}
+
+.memory-icon {
+    font-size: 35px;
+    color: #C1CE9C;
+}
+
+.memory-placeholder h2 {
+    margin-top: 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 500;
+    color: #FFFFF0;
+}
+
+.memory-placeholder p {
+    max-width: 350px;
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: rgba(255,255,240,0.7);
+}
+
+.coming-soon {
+    margin-top: 25px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #C1CE9C;
+}
+
+/* FOOTER NOTE */
+
+.archive-footer-note {
+    text-align: center;
+    margin: 65px auto 35px;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #C1CE9C;
+}
+
+/* NAVIGATION */
+
+.archive-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+@media (max-width: 600px) {
+    .archive-header {
+        margin: 65px auto 50px;
+    }
+
+    .archive-label {
+        font-size: 8px;
+    }
+
+    .memory-placeholder {
+        min-height: 280px;
+    }
+
+    .memory-placeholder h2 {
+        font-size: 28px;
+    }
+}
+
+/* ==========================
+   BUBBLY BLUEBERRY 🍇
+========================== */
+
+body {
+    font-family: 'Nunito', sans-serif;
+    letter-spacing: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.opening-content h1,
+.beginning-content h1,
+.archive-header h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    letter-spacing: -2px;
+    line-height: 1.05;
+}
+
+.intro,
+.beginning-text,
+.archive-header > p,
+.little-note p,
+.memory-placeholder p {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 600;
+    line-height: 1.9;
+}
+
+.small-heading,
+.handwritten,
+.archive-handwriting,
+.note-heading,
+.archive-footer-note {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+}
+
+.start-button,
+.next-button {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: none;
+    border-radius: 30px;
+}
+
+/* FREE-FLOWING PHOTO DIARY */
+
+.photo-diary {
+    max-width: 1000px;
+    margin: 70px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 55px 45px;
+    padding: 25px;
+}
+
+.photo-item {
+    width: 230px;
+    transition: transform 0.35s ease;
+}
+
+.photo-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: none;
+    border-radius: 3px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.photo-item p {
+    font-family: 'Caveat', cursive;
+    color: #C1CE9C;
+    font-size: 21px;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.photo-one {
+    transform: rotate(-5deg);
+}
+
+.photo-two {
+    transform: rotate(4deg);
+    margin-top: 65px;
+}
+
+.photo-three {
+    transform: rotate(3deg);
+}
+
+.photo-four {
+    transform: rotate(-4deg);
+    margin-top: 55px;
+}
+
+.photo-item:hover {
+    transform: rotate(0deg) scale(1.06);
+    z-index: 2;
+}
+
+@media (max-width: 600px) {
+    .photo-diary {
+        gap: 40px 20px;
+    }
+
+    .photo-item {
+        width: 42%;
+    }
+}
+
+
+/* DEAR ASHU */
+
+.letters-page {
+    min-height: 100vh;
+    padding: 30px 7%;
+    background:
+        radial-gradient(ellipse at 50% 30%, #392332, #20111B 75%);
+}
+
+.letters-header {
+    text-align: center;
+    margin: 75px auto 60px;
+}
+
+.letters-header h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(65px, 9vw, 100px);
+    color: #FFFFF0;
+    margin: 20px 0;
+}
+
+.letters-header h1 em {
+    color: #C1CE9C;
+}
+
+.letters-header > p {
+    color: rgba(255,255,240,0.75);
+    font-family: 'Nunito', sans-serif;
+}
+
+.letters-doodle {
+    display: block;
+    margin-top: 20px;
+    color: #C1CE9C;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+}
+
+/* LETTERS */
+
+.letter-area {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.letter {
+    padding: 35px;
+    border-radius: 28px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,240,0.12),
+        rgba(193,206,156,0.08),
+        rgba(255,255,240,0.035)
+    );
+
+    border: 1px solid rgba(193,206,156,0.2);
+
+    box-shadow:
+        inset 0 1px 20px rgba(255,255,240,0.05),
+        0 15px 40px rgba(0,0,0,0.15);
+}
+
+.letter-number {
+    color: #C1CE9C;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.letter h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: #FFFFF0;
+    margin-top: 15px;
+}
+
+.letter-preview {
+    color: rgba(255,255,240,0.65);
+    margin-top: 8px;
+    font-family: 'Nunito', sans-serif;
+}
+
+.letter-button {
+    margin-top: 25px;
+    border: none;
+    border-radius: 30px;
+    background: #C1CE9C;
+    color: #20111B;
+    padding: 13px 24px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.letter-button:hover {
+    transform: translateY(-3px);
+}
+
+/* UNFOLDING LETTER */
+
+.letter-content {
+    display: none;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px dashed rgba(193,206,156,0.35);
+
+    color: #FFFFF0;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.letter-content p {
+    margin-bottom: 18px;
+}
+
+.letter-signature {
+    font-family: 'Caveat', cursive;
+    color: #C1CE9C;
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.letters-footer-note {
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #C1CE9C;
+    margin: 55px 0 25px;
+}
+
+@media(max-width:600px) {
+    .letter {
+        padding: 25px;
+    }
+
+    .letter h2 {
+        font-size: 27px;
+    }
+}
+
+
+/* ==========================
+   CLASSIFIED
+========================== */
+
+.classified-page {
+    min-height: 100vh;
+    padding: 30px 7%;
+    background:
+        radial-gradient(ellipse at 50% 30%, #392332, #20111B 75%);
+}
+
+.classified-header {
+    text-align: center;
+    margin: 80px auto 70px;
+}
+
+.classified-header h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(65px, 9vw, 100px);
+    color: #FFFFF0;
+    margin: 20px 0;
+}
+
+.classified-header h1 span {
+    color: #C1CE9C;
+}
+
+.classified-header > p {
+    color: rgba(255,255,240,0.75);
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+}
+
+.classified-note {
+    display: block;
+    margin-top: 20px;
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #C1CE9C;
+}
+
+/* SECRET FILES */
+
+.secret-area {
+    max-width: 750px;
+    margin: auto;
+}
+
+.secret-intro {
+    margin-bottom: 30px;
+    color: #C1CE9C;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.secret-intro p {
+    margin-top: 10px;
+    color: rgba(255,255,240,0.65);
+    font-size: 13px;
+    letter-spacing: 0;
+}
+
+/* CLICKABLE FILES */
+
+.secret-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.secret-item {
+    width: 100%;
+    padding: 22px;
+    border: 1px solid rgba(193,206,156,0.2);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        110deg,
+        rgba(255,255,240,0.08),
+        rgba(193,206,156,0.05)
+    );
+
+    color: #FFFFF0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.secret-item:hover {
+    background: rgba(193,206,156,0.14);
+    transform: translateX(5px);
+}
+
+.secret-item span:first-child {
+    color: #C1CE9C;
+    font-size: 19px;
+}
+
+.secret-message {
+    display: none;
+    padding: 22px 25px;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #FFFFF0;
+
+    background: rgba(193,206,156,0.07);
+    border-radius: 15px;
+    margin-top: -5px;
+    animation: appear 0.4s ease;
+}
+
+.classified-footer-note {
+    text-align: center;
+    margin: 60px auto 35px;
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    color: #C1CE9C;
+}
+
+@media(max-width:600px) {
+    .secret-item {
+        font-size: 12px;
+        padding: 17px;
+    }
+}
+
+/* ==========================
+   THE BIRTHDAY CAKE 🎂
+========================== */
+
+.cake-page {
+    min-height: 100vh;
+    padding: 30px 7%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background:
+        radial-gradient(ellipse at 50% 50%,
+        #493044 0%,
+        #20111B 75%);
+}
+
+.cake-content {
+    text-align: center;
+    padding: 55px 10px;
+    animation: appear 1s ease;
+}
+
+.cake-label {
+    color: #C1CE9C;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.cake-content h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(55px, 9vw, 85px);
+    color: #FFFFF0;
+    margin-top: 20px;
+}
+
+.cake-content h1 span {
+    color: #C1CE9C;
+}
+
+.cake-intro {
+    font-family: 'Nunito', sans-serif;
+    color: rgba(255,255,240,0.75);
+    margin: 15px auto;
+    max-width: 400px;
+    line-height: 1.8;
+}
+
+/* CAKE SCENE */
+
+.cake-scene {
+    position: relative;
+    width: 300px;
+    height: 260px;
+    margin: 55px auto 25px;
+}
+
+.cake-body {
+    position: absolute;
+    width: 235px;
+    height: 105px;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: linear-gradient(
+        100deg,
+        #806078,
+        #B58BA2,
+        #806078
+    );
+
+    border-radius: 15px 15px 22px 22px;
+
+    box-shadow:
+        inset 0 8px 12px rgba(255,255,240,0.18),
+        0 18px 30px rgba(0,0,0,0.25);
+}
+
+.cake-top {
+    position: absolute;
+    width: 235px;
+    height: 38px;
+    bottom: 122px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+    background: #FFFFF0;
+    z-index: 2;
+}
+
+.cake-top::after {
+    content: "";
+    position: absolute;
+    width:  100%;
+    height: 20px;
+    bottom: -8px;
+    border-radius: 25%;
+transform: translateX(-50%);
+left: 50%;
+    background: #E8D9CC;
+    z-index: 2;
+}
+
+.cake-plate {
+    position: absolute;
+    width: 275px;
+    height: 22px;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+    background: linear-gradient(
+        90deg,
+        #C1CE9C,
+        #FFFFF0,
+        #C1CE9C
+    );
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.cake-decoration {
+    position: absolute;
+    width: 100%;
+    top: 45px;
+    text-align: center;
+    color: #FFFFF0;
+    font-size: 20px;
+}
+
+/* CANDLES */
+
+.candles {
+    position: absolute;
+    bottom: 155px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 27px;
+    z-index: 3;
+}
+
+.candle {
+    width: 13px;
+    height: 75px;
+    position: relative;
+}
+
+.candle-stick {
+    width: 13px;
+    height: 60px;
+    position: absolute;
+    bottom: 0;
+
+    border-radius: 5px;
+    background: repeating-linear-gradient(
+        135deg,
+        #C1CE9C,
+        #C1CE9C 5px,
+        #FFFFF0 5px,
+        #FFFFF0 10px
+    );
+}
+
+.wick {
+    position: absolute;
+    height: 8px;
+    width: 2px;
+    background: #20111B;
+    top: 7px;
+    left: 5px;
+}
+
+.flame {
+    position: absolute;
+    top: -16px;
+    left: 2px;
+
+    width: 10px;
+    height: 17px;
+
+    background: #FFC86B;
+    border-radius: 50% 50% 45% 45%;
+
+    box-shadow:
+        0 0 12px #FFB84D,
+        0 0 25px rgba(255,184,77,0.6);
+
+    animation: flicker 0.5s infinite alternate;
+    transform-origin: bottom;
+}
+
+.flame.off {
+    display: none;
+}
+
+@keyframes flicker {
+    from {
+        transform: rotate(-5deg) scale(0.95);
+    }
+    to {
+        transform: rotate(5deg) scale(1.08);
+    }
+}
+
+/* SPARKLES */
+
+.cake-sparkle {
+    position: absolute;
+    color: #C1CE9C;
+    font-size: 24px;
+    animation: sparkle 2s infinite alternate;
+}
+
+.sparkle-one {
+    top: 45px;
+    left: 15px;
+}
+
+.sparkle-two {
+    top: 15px;
+    right: 20px;
+}
+
+.sparkle-three {
+    bottom: 60px;
+    right: 5px;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* INSTRUCTIONS */
+
+#cake-instruction {
+    color: #FFFFF0;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 27px;
+    margin-top: 15px;
+}
+
+.cake-hint {
+    font-family: 'Nunito', sans-serif;
+    color: rgba(255,255,240,0.65);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* BUTTONS */
+
+.cake-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.blow-button {
+    border: none;
+    border-radius: 40px;
+    padding: 15px 30px;
+    background: #C1CE9C;
+    color: #20111B;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.blow-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(193,206,156,0.2);
+}
+
+.tap-button {
+    background: transparent;
+    border: none;
+    color: #C1CE9C;
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 12px;
+}
+
+/* REVEAL */
+
+.birthday-reveal {
+    display: none;
+    max-width: 480px;
+    margin: 45px auto 0;
+    animation: appear 1s ease;
+}
+
+.birthday-reveal.show {
+    display: block;
+}
+
+.reveal-star {
+    font-size: 40px;
+    color: #C1CE9C;
+}
+
+.birthday-reveal h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #C1CE9C;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.birthday-reveal p {
+    font-family: 'Nunito', sans-serif;
+    color: #FFFFF0;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.reveal-signature {
+    display: block;
+    font-family: 'Caveat', cursive;
+    color: #C1CE9C;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+@media(max-width: 600px) {
+    .cake-scene {
+        transform: scale(0.9);
+        margin: 35px auto;
+    }
+
+    .cake-content {
+        padding: 45px 5px;
+    }
+}
+
+

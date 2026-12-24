@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="classified-page">
+
+    <nav class="chapter-nav">
+        <a href="page3.html" class="back-button">← </a>
+        <span>CHAPTER 04 </span>
+    </nav>
+
+    <header class="classified-header">
+        <span class="chapter-label">TOP SECRET (KIND OF)</span>
+
+        <h1>Classi<span>fied.</span></h1>
+
+        <p>
+            You weren't supposed to find this.
+            Actually, you were. That's why its here.. wht am i saying-
+        </p>
+
+        <span class="classified-note">
+            shhh. don't tell anyone. 
+        </span>
+    </header>
+
+    <section class="secret-area">
+
+        <div class="secret-intro">
+            <span>THE FILE CABINET</span>
+            <p>Some things are better discovered than explained....</p>
+        </div>
+
+        <div class="secret-list">
+
+            <button class="secret-item" onclick="revealSecret('secret1')">
+                <span>🥀</span>
+                <span>FILE 001... A LITTLE SECRET</span>
+                <span></span>
+            </button>
+
+            <div class="secret-message" id="secret1">
+                <p>
+                    Hate to admit but...You are genuinely one of the most interesting
+                    people i have had the pleasure of knowing..and i m very grateful for that...
+                    Dont let that get to your head though!!
+                </p>
+            </div>
+
+
+            <button class="secret-item" onclick="revealSecret('secret2')">
+                <span>🦅</span>
+                <span>FILE 002 ..REPORT AGAINST YOU...</span>
+                <span></span>
+            </button>
+
+            <div class="secret-message" id="secret2">
+                <p>
+                    Subject: Ashish Kumar.
+
+                    <br><br>
+                    Known crimes: Being annoying, Being weird, Being extreamly irritating
+                    and somehow getting an entire website dedicated to him...
+                </p>
+            </div>
+
+
+            <button class="secret-item" onclick="revealSecret('secret3')">
+                <span>🤩</span>
+                <span>FILE 003... SOMETHING TO REMEMBER</span>
+                <span↗</span>
+            </button>
+
+            <div class="secret-message" id="secret3">
+                <p>
+                    I hope you never forget how many people
+                    are genuinely rooting for you.And love you... exept me i hate yuo dil se <3
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <p class="classified-footer-note">
+        
+    </p>
+
+    <div class="archive-navigation">
+        <a href="page3.html" class="next-button">← </a>
+        <a href="page5.html" class="next-button">→</a>
+    </div>
+
+    <footer class="chapter-footer">
+        UNAUTHORIZED ACCESS: ABSOLUTELY ENCOURAGED.
+    </footer>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
